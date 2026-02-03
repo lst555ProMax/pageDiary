@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Diary</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body class="page">
+    <div class="layout">
+      <header class="header">
+        <div
+          class="favicon-box"
+          aria-label="Favicon"
+        >
+          <span class="favicon-fallback">ICON</span>
+        </div>
+        <div class="title-wrap">
+          <h1 class="title">当前页面标题</h1>
+        </div>
+      </header>
+      <div class="mode-switch" role="tablist" aria-label="笔记范围">
+        <button class="mode-tab active" data-mode="page" role="tab" aria-selected="true">
+          当前页面
+        </button>
+        <button class="mode-tab" data-mode="site" role="tab" aria-selected="false">
+          整个网站
+        </button>
+      </div>
+
+      <main class="content">
+        <textarea
+          class="note"
+          placeholder="在此记录你的想法..."
+        ></textarea>
+      </main>
+
+      <footer class="status">
+        已自动保存
+      </footer>
+    </div>
+
+    <script src="sidepanel.js"></script>
+  </body>
+</html>
